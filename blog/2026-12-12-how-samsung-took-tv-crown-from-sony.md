@@ -16,6 +16,8 @@ In 1969 Samsung was a sugar and textile company with no experience in electronic
 
 This is part of a series on how technology companies rise and fall. The previous post is [The Fall of Japan's Electronics Giants](/blog/fall-of-japan-electronics-giants).
 
+![Timeline: Samsung from 1969 joint ventures to passing Sony in 2006 and buying out S-LCD in 2011](/images/tech-history/samsung-sony-timeline.svg)
+
 ## Step 1: learn from Japan (1960s to 1980s)
 
 Samsung began by setting up joint ventures with Japanese companies: Samsung-Sanyo Electric and Samsung-NEC.

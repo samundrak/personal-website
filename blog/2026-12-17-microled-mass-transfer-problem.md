@@ -29,6 +29,8 @@ MicroLED uses millions of microscopic inorganic LEDs instead. In principle this 
 
 ## The core problem: pick and place
 
+![Diagram: MicroLEDs grown on a wafer are picked and placed onto a display, about 25 million per 4K screen](/images/tech-history/microled-mass-transfer.svg)
+
 OLED and LCD layers are grown chemically onto sheets of glass. The whole panel is made in place.
 
 MicroLEDs cannot be made that way. Each one is a tiny semiconductor light, grown on a wafer. Every single one then has to be physically picked up and placed onto the display's circuit board.

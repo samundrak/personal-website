@@ -18,6 +18,8 @@ This is part of a series on screens and television. The previous post is [MicroL
 
 ## The five steps
 
+![Diagram: side view of a CRT with electron guns, deflection yoke and phosphor screen, and front view of the scan lines](/images/tech-history/crt-scan.svg)
+
 ```text
 antenna/cable -> tuner -> electron guns -> deflection yoke -> phosphor screen -> your eye
 ```

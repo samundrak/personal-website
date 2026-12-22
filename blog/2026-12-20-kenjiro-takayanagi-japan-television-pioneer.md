@@ -28,15 +28,19 @@ In 1925 he took a German Braun oscilloscope tube and modified it. He added a the
 
 ### December 25, 1926
 
-On that day Takayanagi transmitted a live electronic image onto his CRT screen. The image was the Japanese katakana character "イ".
+On that day, at Hamamatsu, Takayanagi displayed an image on his CRT screen. The image was the Japanese katakana character "イ", written on a mica plate.
 
-This was a full year before Philo Farnsworth's 1927 demonstration in the United States.
+The system was half electronic. The receiver was a cathode-ray tube, with no moving parts. The camera side still used a mechanical Nipkow disk to scan the image. So this was the first time a CRT was used to show a television picture, a year before Philo Farnsworth's 1927 demonstration in the United States, but Farnsworth's system was the first to be electronic at both ends.
+
+![Diagram: Takayanagi's 1926 system with a mechanical Nipkow disk camera and an electronic CRT receiver](/images/tech-history/takayanagi-1926-system.svg)
 
 ## Not a copy
 
 Takayanagi's 1926 result was an original invention, developed at the same time as the Western systems.
 
-In 1934 he travelled to the United States to meet RCA's Vladimir Zworykin. They met as equals. By then Takayanagi had filed so many original Japanese CRT patents that RCA's own patents were rejected in Japan.
+His patents show it. From 1927 he filed Japanese patents for his cathode-ray and camera tubes. Because of them, Zworykin's own patents for the Iconoscope and related technology were rejected in Japan.
+
+The camera tube was the part he had not solved. In late 1933 he heard about Zworykin's Iconoscope, and in 1934 he travelled to the United States and met Zworykin at the RCA research laboratories. He met Philo Farnsworth on the same trip.
 
 ## How Japan and the West communicated
 
@@ -44,7 +48,7 @@ With no internet and no air travel, ideas still moved between continents. Three 
 
 1. **Scientific journals.** Universities around the world subscribed to international physics and engineering magazines. Takayanagi learned about electronic scanning from a French journal. Published findings crossed oceans by steamship within weeks or months.
 2. **Patent offices.** International patent filings forced engineers and lawyers in New York, London and Tokyo to translate and examine each other's designs in order to avoid infringement.
-3. **Ocean voyages.** In 1934 Takayanagi went by steamship to RCA's headquarters in New Jersey. He spoke fluent English with Zworykin and they exchanged camera and display research in person.
+3. **Ocean voyages.** In 1934 Takayanagi crossed the Pacific by ship and visited the RCA research laboratories, where he discussed camera and display research with Zworykin in person.
 
 ## What he built afterwards
 
@@ -93,6 +97,6 @@ The second era, the camcorder, depended on exactly the kind of helical scan tape
 
 ## Summary
 
-Takayanagi put an image on a CRT in 1926 and held patents strong enough that RCA had to deal with him as an equal. He then spent decades at JVC building the consumer television and videotape industries. He is far less known outside Japan than Baird or Farnsworth, and he belongs on the same list.
+Takayanagi put an image on a CRT in 1926 and held patents strong enough to block RCA's in Japan. He then spent decades at JVC building the consumer television and videotape industries. He is far less known outside Japan than Baird or Farnsworth, and he belongs on the same list.
 
 The series continues with how television pictures travel from the studio to the set: [How TV Signals Reach You](/blog/how-tv-signals-reach-you).

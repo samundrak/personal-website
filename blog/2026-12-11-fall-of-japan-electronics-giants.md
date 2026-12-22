@@ -18,6 +18,8 @@ This is part of a series on how technology companies rise and fall. The previous
 
 ## How far they fell
 
+![Bar chart: Japan's share of DRAM, LCD and lithium-ion battery markets at peak and later](/images/tech-history/japan-market-share.svg)
+
 Japan's share of several global markets shows the scale of the change.
 
 | Product | Peak share | Later share |

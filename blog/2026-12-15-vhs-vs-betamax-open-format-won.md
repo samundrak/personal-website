@@ -47,6 +47,8 @@ Once the rental shelves were mostly VHS, the choice for a family buying a record
 
 ## The outcome
 
+![Diagram: Betamax with 1-hour tapes and one maker, VHS with 2-hour tapes and five makers](/images/tech-history/vhs-vs-betamax.svg)
+
 | | Betamax (Sony) | VHS (JVC) |
 |---|---|---|
 | Launch | 1975 | 1976 |

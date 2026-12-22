@@ -44,6 +44,8 @@ Windows Phone failed to attract enough users or developers. In 2014 Nokia sold i
 
 ## The timeline
 
+![Diagram: Nokia stepping down from 40% market share in 2007 to the sale of its phone division in 2014](/images/tech-history/nokia-decline.svg)
+
 | Year | Event |
 |---|---|
 | 2007 | Nokia holds over 40% of the global phone market. iPhone launches. |

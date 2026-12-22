@@ -60,6 +60,8 @@ So Fujifilm diversified aggressively into medical imaging, pharmaceuticals and c
 
 ## Three companies, three outcomes
 
+![Diagram: digital photography hits Kodak, Konica Minolta and Fujifilm, and each ends up somewhere different](/images/tech-history/kodak-konica-fujifilm.svg)
+
 | Company | What it did | Where it ended up |
 |---|---|---|
 | Kodak | Protected film revenue despite owning digital patents | Bankruptcy in 2012, now a small B2B printing company |

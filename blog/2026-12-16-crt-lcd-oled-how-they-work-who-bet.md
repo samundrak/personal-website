@@ -18,6 +18,8 @@ This is the first post in a series on screens and television. The business backg
 
 ## How each technology works
 
+![Diagram: a CRT beam hitting phosphor, LCD layers over a backlight, and self-lit OLED pixels](/images/tech-history/crt-lcd-oled.svg)
+
 ### CRT: cathode-ray tube
 
 A CRT is a heavy glass vacuum tube. At the back, an electron gun fires beams of electrons at the front of the tube, which is coated with phosphor. The phosphor glows where the beam hits. The beam sweeps across the screen line by line to build the picture.
@@ -72,7 +74,7 @@ LG Display spent billions and ended up with a near-monopoly on large OLED TV pan
 
 Chinese companies such as BOE, TCL and Hisense are now using against South Korea the same playbook of scale and state support that South Korea used against Japan.
 
-- **Subsidised factories.** With free land, tax breaks and state funding, BOE built huge LCD plants and pushed panel prices so low that Samsung exited LCD manufacturing by 2020.
+- **Subsidised factories.** With free land, tax breaks and state funding, BOE built huge LCD plants and pushed panel prices down. Samsung Display planned to stop making LCD panels in 2020, delayed the exit when demand rose during the pandemic, and ended LCD production in June 2022.
 - **Mini-LED.** TCL and Hisense adopted Mini-LED, which uses thousands of very small backlight zones behind an LCD to get close to OLED quality at about half the price, in sizes from 85 to over 100 inches.
 - **Market share.** TCL and Hisense now trade the number two position in global TV shipments behind Samsung. BOE is the world's largest flat-panel display supplier. Korean companies have moved up into ultra-premium OLED and rollable displays.
 

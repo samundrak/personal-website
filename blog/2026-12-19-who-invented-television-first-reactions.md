@@ -18,6 +18,8 @@ This is part of a series on screens and television. The previous post is [How a 
 
 ## The inventors
 
+![Timeline: Braun 1897, Baird 1925, Takayanagi 1926, Farnsworth 1927, Zworykin 1929, World's Fair 1939](/images/tech-history/tv-inventors-timeline.svg)
+
 ### Karl Ferdinand Braun (Germany, 1897)
 
 Braun invented the cathode-ray oscilloscope tube. It was a scientific instrument, not a television, but every CRT set that came later is built on it.

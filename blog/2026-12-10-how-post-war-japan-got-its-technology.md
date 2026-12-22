@@ -22,6 +22,8 @@ Japan had little money after the war, but it had one large asset: a big, discipl
 
 Japanese companies did not try to invent everything from nothing. They took technologies that already existed in the West, broke them down, and made them smaller, cheaper, more reliable and better built.
 
+![Diagram: Japan gets technology by licensing, teardowns and U.S. transfer, improves it, and exports it, sheltered by MITI](/images/tech-history/japan-technology-playbook.svg)
+
 ## How Japan got access to the technology
 
 Three channels did most of the work.

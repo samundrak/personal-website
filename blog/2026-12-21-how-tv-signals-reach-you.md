@@ -16,6 +16,8 @@ A television picture can reach a home in three ways: through the air from a towe
 
 This is the first post in a series on wireless and signals. What the set does with the signal once it arrives is covered in [How a CRT TV Painted a Picture Line by Line](/blog/how-crt-tv-painted-picture-line-by-line).
 
+![Diagram: broadcast, satellite and cable routes from source to television](/images/tech-history/tv-signal-routes.svg)
+
 ## Over the air: sending
 
 ### 1. Modulation

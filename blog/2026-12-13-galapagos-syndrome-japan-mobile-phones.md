@@ -32,6 +32,8 @@ Japanese feature phones were called garakei, short for "Galapagos keitai" (keita
 
 Tap-to-pay did not become common in most countries until more than a decade later.
 
+![Diagram: Japanese garakei features on one side, global platforms on the other, separated by a wall of proprietary standards](/images/tech-history/galapagos-syndrome.svg)
+
 ## Why the phones did not travel
 
 Three things kept these phones inside Japan.

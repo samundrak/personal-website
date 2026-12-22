@@ -23,7 +23,7 @@ Long-distance messages once depended on line of sight: smoke, mirrors (heliograp
 ## Who found radio waves
 
 - **1864, James Clerk Maxwell.** The Scottish physicist proved mathematically that oscillating electric charges radiate invisible electromagnetic waves that travel at the speed of light.
-- **1886, Heinrich Hertz.** The German physicist proved it physically. He used a high-voltage spark transmitter and a copper detector ring with a microscopic gap.
+- **1886 to 1889, Heinrich Hertz.** The German physicist proved it physically in a series of experiments, with the key papers published in 1887 and 1888. He used a high-voltage spark transmitter and a copper detector ring with a microscopic gap.
 
 Hertz also found a way to "see" the waves. In a dark room he watched tiny 0.01 mm sparks jump across his copper loop. He reflected the waves off a zinc wall to form standing waves, then walked across the lab with a ruler, mapping where the sparks were bright (wave crests) and where they vanished (nodes). He also bent the waves through asphalt prisms.
 
@@ -49,6 +49,8 @@ In a room with a 10-foot ceiling, 2.4 GHz and 5 GHz waves do not sit at a partic
 - **2.4 GHz:** each ripple is about 12 cm long. It is large enough to pass through doors and walls into the next room.
 - **5 GHz:** each ripple is about 6 cm long. It carries far more data in the same room and is easily blocked when a door is closed.
 
+![Diagram: a 2.4 GHz wave with 12 cm ripples passing through a wall, and a 5 GHz wave with 6 cm ripples mostly blocked](/images/tech-history/wifi-wavelengths.svg)
+
 ## The 2.4 GHz unlicensed band
 
 The band from 2.400 to 2.4835 GHz was opened as free public spectrum by the FCC in 1985. Regulators gave it away because microwave ovens operate at 2.45 GHz and leak static, which made the band unattractive to the military and to TV broadcasters.
@@ -56,6 +58,8 @@ The band from 2.400 to 2.4835 GHz was opened as free public spectrum by the FCC 
 Think of it as a free public highway that anyone may use without a licence. It is divided into 11 narrow lanes, called channels. Wi-Fi signals are wider than one lane and spill into the neighbouring ones. Only channels 1, 6 and 11 do not overlap.
 
 Wi-Fi, Bluetooth, Zigbee devices, baby monitors and drones all share this highway. When several transmit in the same lane at once, their signals collide. This is interference, and devices have to pause and send again. The 5 GHz and 6 GHz bands are newer and wider, with no microwave ovens in them. Wi-Fi 7 can use the 5 GHz and 6 GHz bands at the same time through Multi-Link Operation (MLO).
+
+![Diagram: the 11 overlapping channels of the 2.4 GHz band, with channels 1, 6 and 11 not overlapping](/images/tech-history/wifi-24ghz-channels.svg)
 
 ## How data sits on a wave
 
