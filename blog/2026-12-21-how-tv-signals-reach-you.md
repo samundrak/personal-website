@@ -10,13 +10,15 @@ author_image_url:
 tags: [technology, television, wireless, how-it-works]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 A television picture can reach a home in three ways: through the air from a tower, from a satellite in orbit, or through a cable. All three start with the same idea, which is to put the picture onto a wave. This post follows each route and then explains how the cable built for television ended up carrying the internet.
 
 <!-- truncate -->
 
 This is the first post in a series on wireless and signals. What the set does with the signal once it arrives is covered in [How a CRT TV Painted a Picture Line by Line](/blog/how-crt-tv-painted-picture-line-by-line).
 
-![Diagram: broadcast, satellite and cable routes from source to television](/images/tech-history/tv-signal-routes.svg)
+<ThemedImage alt="Diagram: broadcast, satellite and cable routes from source to television" sources={{light: '/images/tech-history/tv-signal-routes.svg', dark: '/images/tech-history/tv-signal-routes-dark.svg'}} />
 
 ## Over the air: sending
 

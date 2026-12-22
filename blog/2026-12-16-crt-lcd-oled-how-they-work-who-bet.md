@@ -10,6 +10,8 @@ author_image_url:
 tags: [technology, displays, television, how-it-works, history]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 Television screens have gone through three main technologies: CRT, LCD and OLED. Each one makes a picture in a different way, and each change of technology also changed which country's companies led the industry. This post explains how the three work and who won each era.
 
 <!-- truncate -->
@@ -18,7 +20,7 @@ This is the first post in a series on screens and television. The business backg
 
 ## How each technology works
 
-![Diagram: a CRT beam hitting phosphor, LCD layers over a backlight, and self-lit OLED pixels](/images/tech-history/crt-lcd-oled.svg)
+<ThemedImage alt="Diagram: a CRT beam hitting phosphor, LCD layers over a backlight, and self-lit OLED pixels" sources={{light: '/images/tech-history/crt-lcd-oled.svg', dark: '/images/tech-history/crt-lcd-oled-dark.svg'}} />
 
 ### CRT: cathode-ray tube
 

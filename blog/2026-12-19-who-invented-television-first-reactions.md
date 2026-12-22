@@ -10,6 +10,8 @@ author_image_url:
 tags: [technology, television, history, inventions]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 Television does not have one inventor. Between 1897 and 1929, several people in different countries built the pieces: a tube, a mechanical system, an electronic system, and a camera. When the results were first shown in public, many people assumed it was a trick. This post covers who built what and how audiences reacted.
 
 <!-- truncate -->
@@ -18,7 +20,7 @@ This is part of a series on screens and television. The previous post is [How a 
 
 ## The inventors
 
-![Timeline: Braun 1897, Baird 1925, Takayanagi 1926, Farnsworth 1927, Zworykin 1929, World's Fair 1939](/images/tech-history/tv-inventors-timeline.svg)
+<ThemedImage alt="Timeline: Braun 1897, Baird 1925, Takayanagi 1926, Farnsworth 1927, Zworykin 1929, World's Fair 1939" sources={{light: '/images/tech-history/tv-inventors-timeline.svg', dark: '/images/tech-history/tv-inventors-timeline-dark.svg'}} />
 
 ### Karl Ferdinand Braun (Germany, 1897)
 

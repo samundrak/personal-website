@@ -10,13 +10,15 @@ author_image_url:
 tags: [business, history, technology, television, displays]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 In 1969 Samsung was a sugar and textile company with no experience in electronics. In 2006 it passed Sony to become the world's largest television maker. It got there in four steps spread over nearly forty years, and Sony itself helped with the last one.
 
 <!-- truncate -->
 
 This is part of a series on how technology companies rise and fall. The previous post is [The Fall of Japan's Electronics Giants](/blog/fall-of-japan-electronics-giants).
 
-![Timeline: Samsung from 1969 joint ventures to passing Sony in 2006 and buying out S-LCD in 2011](/images/tech-history/samsung-sony-timeline.svg)
+<ThemedImage alt="Timeline: Samsung from 1969 joint ventures to passing Sony in 2006 and buying out S-LCD in 2011" sources={{light: '/images/tech-history/samsung-sony-timeline.svg', dark: '/images/tech-history/samsung-sony-timeline-dark.svg'}} />
 
 ## Step 1: learn from Japan (1960s to 1980s)
 

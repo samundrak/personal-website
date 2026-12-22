@@ -10,6 +10,8 @@ author_image_url:
 tags: [technology, wireless, how-it-works, wifi, mobile]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 Wi-Fi, phone calls, television and Bluetooth all use radio waves. The terms around them, such as GHz, bands, channels and spectrum, are used all the time and explained rarely. This post starts from the discovery of radio waves and works up to how a small battery-powered phone can talk to a tower miles away.
 
 <!-- truncate -->
@@ -49,7 +51,7 @@ In a room with a 10-foot ceiling, 2.4 GHz and 5 GHz waves do not sit at a partic
 - **2.4 GHz:** each ripple is about 12 cm long. It is large enough to pass through doors and walls into the next room.
 - **5 GHz:** each ripple is about 6 cm long. It carries far more data in the same room and is easily blocked when a door is closed.
 
-![Diagram: a 2.4 GHz wave with 12 cm ripples passing through a wall, and a 5 GHz wave with 6 cm ripples mostly blocked](/images/tech-history/wifi-wavelengths.svg)
+<ThemedImage alt="Diagram: a 2.4 GHz wave with 12 cm ripples passing through a wall, and a 5 GHz wave with 6 cm ripples mostly blocked" sources={{light: '/images/tech-history/wifi-wavelengths.svg', dark: '/images/tech-history/wifi-wavelengths-dark.svg'}} />
 
 ## The 2.4 GHz unlicensed band
 
@@ -59,7 +61,7 @@ Think of it as a free public highway that anyone may use without a licence. It i
 
 Wi-Fi, Bluetooth, Zigbee devices, baby monitors and drones all share this highway. When several transmit in the same lane at once, their signals collide. This is interference, and devices have to pause and send again. The 5 GHz and 6 GHz bands are newer and wider, with no microwave ovens in them. Wi-Fi 7 can use the 5 GHz and 6 GHz bands at the same time through Multi-Link Operation (MLO).
 
-![Diagram: the 11 overlapping channels of the 2.4 GHz band, with channels 1, 6 and 11 not overlapping](/images/tech-history/wifi-24ghz-channels.svg)
+<ThemedImage alt="Diagram: the 11 overlapping channels of the 2.4 GHz band, with channels 1, 6 and 11 not overlapping" sources={{light: '/images/tech-history/wifi-24ghz-channels.svg', dark: '/images/tech-history/wifi-24ghz-channels-dark.svg'}} />
 
 ## How data sits on a wave
 

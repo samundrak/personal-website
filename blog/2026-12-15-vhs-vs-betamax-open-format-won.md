@@ -10,6 +10,8 @@ author_image_url:
 tags: [business, history, technology, japan, video]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 Sony launched Betamax in 1975. JVC launched VHS a year later, in 1976. Betamax had a head start and a slightly sharper picture. By 1988 Sony had given up and was making VHS players. The format war from 1975 to 1988 is a standard example of a better product losing, and it was decided by three choices JVC made.
 
 <!-- truncate -->
@@ -47,7 +49,7 @@ Once the rental shelves were mostly VHS, the choice for a family buying a record
 
 ## The outcome
 
-![Diagram: Betamax with 1-hour tapes and one maker, VHS with 2-hour tapes and five makers](/images/tech-history/vhs-vs-betamax.svg)
+<ThemedImage alt="Diagram: Betamax with 1-hour tapes and one maker, VHS with 2-hour tapes and five makers" sources={{light: '/images/tech-history/vhs-vs-betamax.svg', dark: '/images/tech-history/vhs-vs-betamax-dark.svg'}} />
 
 | | Betamax (Sony) | VHS (JVC) |
 |---|---|---|

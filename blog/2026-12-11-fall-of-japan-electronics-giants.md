@@ -10,6 +10,8 @@ author_image_url:
 tags: [business, history, technology, japan]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 In the late 1980s, Japanese companies dominated consumer electronics and semiconductors. By the early 2010s, Sony, Panasonic and Sharp were losing billions and their bonds were rated as junk. No single mistake caused this. Five problems arrived close together and made each other worse.
 
 <!-- truncate -->
@@ -18,7 +20,7 @@ This is part of a series on how technology companies rise and fall. The previous
 
 ## How far they fell
 
-![Bar chart: Japan's share of DRAM, LCD and lithium-ion battery markets at peak and later](/images/tech-history/japan-market-share.svg)
+<ThemedImage alt="Bar chart: Japan's share of DRAM, LCD and lithium-ion battery markets at peak and later" sources={{light: '/images/tech-history/japan-market-share.svg', dark: '/images/tech-history/japan-market-share-dark.svg'}} />
 
 Japan's share of several global markets shows the scale of the change.
 

@@ -10,6 +10,8 @@ author_image_url:
 tags: [technology, displays, how-it-works, manufacturing]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 MicroLED is widely described as the best display technology that exists. It is also the reason a MicroLED television costs over 100,000 dollars and why there is no MicroLED phone or watch in the shops. The screen itself works. The difficulty is in building it, and that difficulty is called the mass transfer problem.
 
 <!-- truncate -->
@@ -29,7 +31,7 @@ MicroLED uses millions of microscopic inorganic LEDs instead. In principle this 
 
 ## The core problem: pick and place
 
-![Diagram: MicroLEDs grown on a wafer are picked and placed onto a display, about 25 million per 4K screen](/images/tech-history/microled-mass-transfer.svg)
+<ThemedImage alt="Diagram: MicroLEDs grown on a wafer are picked and placed onto a display, about 25 million per 4K screen" sources={{light: '/images/tech-history/microled-mass-transfer.svg', dark: '/images/tech-history/microled-mass-transfer-dark.svg'}} />
 
 OLED and LCD layers are grown chemically onto sheets of glass. The whole panel is made in place.
 

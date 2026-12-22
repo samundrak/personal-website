@@ -10,6 +10,8 @@ author_image_url:
 tags: [business, history, technology, mobile]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 In 2007 Nokia sold more than 40% of all mobile phones in the world. Within six years it had lost 90% of its market value, and in 2014 its phone division was sold to Microsoft. Nokia was not short of engineers or money. It made four mistakes, and each one made the next harder to fix.
 
 <!-- truncate -->
@@ -44,7 +46,7 @@ Windows Phone failed to attract enough users or developers. In 2014 Nokia sold i
 
 ## The timeline
 
-![Diagram: Nokia stepping down from 40% market share in 2007 to the sale of its phone division in 2014](/images/tech-history/nokia-decline.svg)
+<ThemedImage alt="Diagram: Nokia stepping down from 40% market share in 2007 to the sale of its phone division in 2014" sources={{light: '/images/tech-history/nokia-decline.svg', dark: '/images/tech-history/nokia-decline-dark.svg'}} />
 
 | Year | Event |
 |---|---|

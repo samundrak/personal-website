@@ -10,6 +10,8 @@ author_image_url:
 tags: [business, history, technology, photography]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 Kodak, Konica and Fujifilm all sold the same thing: photographic film. When digital cameras arrived, all three faced the same threat. One went bankrupt, one left the camera business, and one is still a large company today. The difference was not who saw digital coming. It was what each company did with what it already knew.
 
 <!-- truncate -->
@@ -60,7 +62,7 @@ So Fujifilm diversified aggressively into medical imaging, pharmaceuticals and c
 
 ## Three companies, three outcomes
 
-![Diagram: digital photography hits Kodak, Konica Minolta and Fujifilm, and each ends up somewhere different](/images/tech-history/kodak-konica-fujifilm.svg)
+<ThemedImage alt="Diagram: digital photography hits Kodak, Konica Minolta and Fujifilm, and each ends up somewhere different" sources={{light: '/images/tech-history/kodak-konica-fujifilm.svg', dark: '/images/tech-history/kodak-konica-fujifilm-dark.svg'}} />
 
 | Company | What it did | Where it ended up |
 |---|---|---|

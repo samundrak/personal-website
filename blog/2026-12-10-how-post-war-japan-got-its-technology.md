@@ -10,6 +10,8 @@ author_image_url:
 tags: [business, history, technology, japan]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 After World War II, Japan was financially ruined. A few decades later its companies led the world in radios, televisions, cameras and cars. This period is often called the Economic Miracle, but it was not luck. It was a deliberate, coordinated plan to get foreign technology and then improve it without stopping.
 
 <!-- truncate -->
@@ -22,7 +24,7 @@ Japan had little money after the war, but it had one large asset: a big, discipl
 
 Japanese companies did not try to invent everything from nothing. They took technologies that already existed in the West, broke them down, and made them smaller, cheaper, more reliable and better built.
 
-![Diagram: Japan gets technology by licensing, teardowns and U.S. transfer, improves it, and exports it, sheltered by MITI](/images/tech-history/japan-technology-playbook.svg)
+<ThemedImage alt="Diagram: Japan gets technology by licensing, teardowns and U.S. transfer, improves it, and exports it, sheltered by MITI" sources={{light: '/images/tech-history/japan-technology-playbook.svg', dark: '/images/tech-history/japan-technology-playbook-dark.svg'}} />
 
 ## How Japan got access to the technology
 

@@ -10,6 +10,8 @@ author_image_url:
 tags: [business, history, technology, japan, mobile]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 In the early 2000s, a phone bought in Japan could browse the internet, pay for a train ticket and show live television. Phones in the rest of the world could do none of that. Yet Japanese handset makers never became global leaders, and after 2008 most of them left the international market. The reason has a name: Galapagos syndrome.
 
 <!-- truncate -->
@@ -32,7 +34,7 @@ Japanese feature phones were called garakei, short for "Galapagos keitai" (keita
 
 Tap-to-pay did not become common in most countries until more than a decade later.
 
-![Diagram: Japanese garakei features on one side, global platforms on the other, separated by a wall of proprietary standards](/images/tech-history/galapagos-syndrome.svg)
+<ThemedImage alt="Diagram: Japanese garakei features on one side, global platforms on the other, separated by a wall of proprietary standards" sources={{light: '/images/tech-history/galapagos-syndrome.svg', dark: '/images/tech-history/galapagos-syndrome-dark.svg'}} />
 
 ## Why the phones did not travel
 

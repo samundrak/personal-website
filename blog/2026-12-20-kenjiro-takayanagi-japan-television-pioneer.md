@@ -10,6 +10,8 @@ author_image_url:
 tags: [technology, television, history, japan, inventions]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 Japan is often described as a country that caught up by licensing and improving Western technology. For television, that description is wrong. A teacher named Kenjiro Takayanagi developed CRT television in Japan in the 1920s, independently and in parallel with inventors in the West. His work later led to mass-market Japanese TVs, to VHS, and to a major optical sensor company.
 
 <!-- truncate -->
@@ -32,7 +34,7 @@ On that day, at Hamamatsu, Takayanagi displayed an image on his CRT screen. The 
 
 The system was half electronic. The receiver was a cathode-ray tube, with no moving parts. The camera side still used a mechanical Nipkow disk to scan the image. So this was the first time a CRT was used to show a television picture, a year before Philo Farnsworth's 1927 demonstration in the United States, but Farnsworth's system was the first to be electronic at both ends.
 
-![Diagram: Takayanagi's 1926 system with a mechanical Nipkow disk camera and an electronic CRT receiver](/images/tech-history/takayanagi-1926-system.svg)
+<ThemedImage alt="Diagram: Takayanagi's 1926 system with a mechanical Nipkow disk camera and an electronic CRT receiver" sources={{light: '/images/tech-history/takayanagi-1926-system.svg', dark: '/images/tech-history/takayanagi-1926-system-dark.svg'}} />
 
 ## Not a copy
 

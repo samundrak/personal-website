@@ -10,6 +10,8 @@ author_image_url:
 tags: [technology, displays, television, how-it-works]
 ---
 
+import ThemedImage from '@theme/ThemedImage';
+
 A CRT television has no pixels that switch on and off the way a modern screen does. It has a beam of electrons that draws the picture from left to right and top to bottom, so fast that the eye sees a complete moving image. This post follows the signal through the set in five steps.
 
 <!-- truncate -->
@@ -18,7 +20,7 @@ This is part of a series on screens and television. The previous post is [MicroL
 
 ## The five steps
 
-![Diagram: side view of a CRT with electron guns, deflection yoke and phosphor screen, and front view of the scan lines](/images/tech-history/crt-scan.svg)
+<ThemedImage alt="Diagram: side view of a CRT with electron guns, deflection yoke and phosphor screen, and front view of the scan lines" sources={{light: '/images/tech-history/crt-scan.svg', dark: '/images/tech-history/crt-scan-dark.svg'}} />
 
 ```text
 antenna/cable -> tuner -> electron guns -> deflection yoke -> phosphor screen -> your eye
